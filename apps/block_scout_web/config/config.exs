@@ -24,7 +24,7 @@ config :block_scout_web, BlockScoutWeb.Tracer,
   trace_key: :blockscout
 
 # Configures gettext
-config :block_scout_web, BlockScoutWeb.Gettext, locales: ~w(en), default_locale: "en"
+config :block_scout_web, BlockScoutWeb.Gettext, locales: ~w(es), default_locale: "es"
 
 config :block_scout_web, BlockScoutWeb.SocialMedia,
   twitter: "PoaNetwork",
@@ -37,7 +37,7 @@ config :block_scout_web, BlockScoutWeb.Chain.TransactionHistoryChartController,
   history_size: 30
 
 config :ex_cldr,
-  default_locale: "en",
+  default_locale: "es",
   default_backend: BlockScoutWeb.Cldr
 
 config :logger, :block_scout_web,

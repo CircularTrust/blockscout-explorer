@@ -50,6 +50,8 @@ $green: #20b760 !default;
 $teal: #009097 !default;
 $cyan: #90e1d8 !default;
 $dark-purple: #923dc3;
+$yellow-circular: #DABC3C;
+$green-circular: #3CDA7D;
 
 $colors: () !default;
 $colors: map-merge(
@@ -71,7 +73,7 @@ $colors: map-merge(
   $colors
 );
 
-$primary: $indigo !default;
+$primary: $green-circular !default;
 $dark-primary: #9b62ff !default;
 $dark-primary-alternate: #9b62ff !default;
 $secondary: #7dd79f !default;
