@@ -1,35 +1,34 @@
 // general
-$primary: #87e1a9;
-$secondary: #87e1a9;
-$tertiary: #bf9cff;
-$additional-font: #fff;
+$primary: #3CDA7D;
+$secondary: #DABC3C;
+$tertiary: #000;
+$additional-font: #000;
 
 // Logo Size
-$navbar-logo-height: 220px;
+$navbar-logo-height: 100px;
 
 // footer
-$footer-background-color: #3c226a;
-$footer-title-color: #fff;
-$footer-text-color: #bda6e7;
-$footer-item-disc-color: $secondary;
-.footer-logo { filter: brightness(0) invert(1); }
+$footer-background-color: #000;
+$footer-title-color: $primary;
+$footer-text-color: #fff;
+$footer-item-disc-color: #000;
+.footer-logo { filter: brightness(100) invert(0); }
 
 // dashboard
 $dashboard-line-color-price: $tertiary; // price left border
 
-$dashboard-banner-chart-legend-label-color: #dcc8ff;
+$dashboard-banner-chart-legend-label-color: #000;
 $dashboard-stats-item-label-color: $dashboard-banner-chart-legend-label-color;
-$dashboard-banner-chart-legend-value-color: #fff; // chart labels
-$dashboard-stats-item-value-color: #fff; // stat values
+$dashboard-banner-chart-legend-value-color: #000; // chart labels
+$dashboard-stats-item-value-color: #000; // stat values
 
-$dashboard-stats-item-border-color: $secondary; // stat border
+$dashboard-stats-item-border-color: #000; // stat border
 
 $dashboard-banner-gradient-start: $primary; // gradient begin
 
 $dashboard-banner-gradient-end: lighten($primary, 5); // gradient end
 
-$dashboard-banner-network-plain-container-background-color: #8258cd; // stats bg
-
+$dashboard-banner-network-plain-container-background-color: $secondary; // stats bg
 
 // navigation
 .navbar { box-shadow: 0px 0px 30px 0px rgba(21, 53, 80, 0.12); } // header shadow
@@ -39,8 +38,8 @@ $header-icon-color-hover: $primary;
 $header-icon-border-color-hover: $primary;
 
 // buttons
-$btn-line-bg: #fff; // button bg
-$btn-line-color: $primary; // button border and font color && hover bg color
+$btn-line-bg: $primary; // button bg
+$btn-line-color: #fff; // button border and font color && hover bg color
 $btn-copy-color: $primary; // btn copy
 $btn-qr-color: $primary; // btn qr-code
 $btn-address-card-icon-color: $primary; // btn address color
@@ -56,13 +55,13 @@ $card-background-1: $primary;
 $card-tab-active: $primary;
 
 .layout-container {
-	.dashboard-banner-container {
-	  background-image: linear-gradient(
-	    to bottom,
-	    $dashboard-banner-gradient-start,
-	    $dashboard-banner-gradient-end
-	  );
-	}
+  .dashboard-banner-container {
+    background-image: linear-gradient(
+                    to bottom,
+                    $dashboard-banner-gradient-start,
+                    $dashboard-banner-gradient-end
+    );
+  }
 }
 
 // Badges
@@ -79,5 +78,5 @@ $api-text-monospace-color: $primary;
 
 // Dark theme
 $dark-primary: #9b62ff;
-$dark-secondary: #87e1a9;
-$dark-primary-alternate: #7e50d0; 
+$dark-secondary: $secondary;
+$dark-primary-alternate: #7e50d0;

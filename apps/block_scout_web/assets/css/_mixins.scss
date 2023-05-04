@@ -148,12 +148,12 @@
   font-weight: 400;
 
   &:hover {
-    background-color: $text-color;
-    color: $bg-color;
+    background-color: #36c471;
+    color: #fff;
     text-decoration: none;
 
     path {
-      fill: $bg-color;
+      fill: #36c471;
     }
   }
 
