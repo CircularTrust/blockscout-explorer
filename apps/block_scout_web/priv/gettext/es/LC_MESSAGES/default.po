@@ -15,58 +15,58 @@ msgstr[1] ""
 #: lib/block_scout_web/templates/common_components/_minimal_proxy_pattern.html.eex:9
 #, elixir-autogen, elixir-format
 msgid " - minimal bytecode implementation that delegates all calls to a known address"
-msgstr ""
+msgstr " - implementación mínima de bytecode que delega todas las llamadas a una dirección conocida"
 
 #: lib/block_scout_web/templates/api_docs/eth_rpc.html.eex:14
 #, elixir-autogen, elixir-format
 msgid " is recommended."
-msgstr ""
+msgstr " es recomendado."
 
 #: lib/block_scout_web/templates/address/_metatags.html.eex:3
 #, elixir-autogen, elixir-format
 msgid "%{address} - %{subnetwork} Explorer"
-msgstr ""
+msgstr "%{address} - Explorador de %{subnetwork}"
 
 #: lib/block_scout_web/templates/block/overview.html.eex:12
 #, elixir-autogen, elixir-format
 msgid "%{block_type} Details"
-msgstr ""
+msgstr "Detalles de %{block_type}"
 
 #: lib/block_scout_web/templates/block/overview.html.eex:55
 #, elixir-autogen, elixir-format
 msgid "%{block_type} Height"
-msgstr ""
+msgstr "Altura de %{block_type}"
 
 #: lib/block_scout_web/templates/block/index.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "%{block_type}s"
-msgstr ""
+msgstr "%{block_type}s"
 
 #: lib/block_scout_web/templates/block/overview.html.eex:85
 #, elixir-autogen, elixir-format
 msgid "%{count} Transaction"
-msgstr ""
+msgstr "%{count} Transacción"
 
 #: lib/block_scout_web/templates/block/overview.html.eex:87
 #: lib/block_scout_web/templates/chain/_block.html.eex:11
 #, elixir-autogen, elixir-format
 msgid "%{count} Transactions"
-msgstr ""
+msgstr "%{count} Transacciones"
 
 #: lib/block_scout_web/templates/chain/_metatags.html.eex:2
 #, elixir-autogen, elixir-format
 msgid "%{subnetwork} %{network} Explorer"
-msgstr ""
+msgstr "Explorador %{subnetwork} %{network}"
 
 #: lib/block_scout_web/templates/layout/_default_title.html.eex:2
 #, elixir-autogen, elixir-format
 msgid "%{subnetwork} Explorer - BlockScout"
-msgstr ""
+msgstr "Explorador %{subnetwork} - BlockScout"
 
 #: lib/block_scout_web/views/transaction_view.ex:369
 #, elixir-autogen, elixir-format
 msgid "(Awaiting internal transactions for status)"
-msgstr ""
+msgstr "(Esperando transacciones internas para el estado)"
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:59
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:70
@@ -74,68 +74,68 @@ msgstr ""
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:104
 #, elixir-autogen, elixir-format
 msgid "(query)"
-msgstr ""
+msgstr "(query)"
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_library_first.html.eex:4
 #, elixir-autogen, elixir-format
 msgid ") may be added for each contract. Click the Add Library button to add an additional one."
-msgstr ""
+msgstr ") se puede agregar para cada contrato. Haz clic en el botón Agregar biblioteca para agregar uno adicional."
 
 #: lib/block_scout_web/templates/layout/app.html.eex:89
 #, elixir-autogen, elixir-format
 msgid "- We're indexing this chain right now. Some of the counts may be inaccurate."
-msgstr ""
+msgstr "- Estamos indexando esta cadena en este momento. Algunos de los recuentos pueden no ser precisos."
 
 #: lib/block_scout_web/templates/block/overview.html.eex:195
 #, elixir-autogen, elixir-format
 msgid "64-bit hash of value verifying proof-of-work (note: null for POA chains)."
-msgstr ""
+msgstr "Hash de 64 bits que verifica la prueba de trabajo del valor (nota: nulo para cadenas POA)."
 
 #: lib/block_scout_web/templates/block/overview.html.eex:97
 #: lib/block_scout_web/templates/transaction_state/_state_change.html.eex:21
 #, elixir-autogen, elixir-format
 msgid "A block producer who successfully included the block onto the blockchain."
-msgstr ""
+msgstr "Un productor de bloques que incluyó con éxito el bloque en la cadena de bloques."
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_library_first.html.eex:4
 #, elixir-autogen, elixir-format
 msgid "A library name called in the .sol file. Multiple libraries (up to "
-msgstr ""
+msgstr "Nombre de una biblioteca llamada en el archivo .sol. Varios bibliotecas (hasta "
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:73
 #, elixir-autogen, elixir-format
 msgid "A string with the name of the action to be invoked."
-msgstr ""
+msgstr "Una cadena con el nombre de la acción a invocar."
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:62
 #, elixir-autogen, elixir-format
 msgid "A string with the name of the module to be invoked."
-msgstr ""
+msgstr "Una cadena con el nombre del módulo a invocar."
 
 #: lib/block_scout_web/templates/account/custom_abi/form.html.eex:24
 #, elixir-autogen, elixir-format
 msgid "ABI"
-msgstr ""
+msgstr "ABI"
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_constructor_args.html.eex:3
 #, elixir-autogen, elixir-format
 msgid "ABI-encoded Constructor Arguments (if required by the contract)"
-msgstr ""
+msgstr "Argumentos de constructor codificados en ABI (si son necesarios para el contrato)"
 
 #: lib/block_scout_web/templates/api_docs/index.html.eex:4
 #, elixir-autogen, elixir-format
 msgid "API Documentation"
-msgstr ""
+msgstr "Documentación de la API"
 
 #: lib/block_scout_web/templates/api_docs/_metatags.html.eex:4
 #, elixir-autogen, elixir-format
 msgid "API endpoints for the %{subnetwork}"
-msgstr ""
+msgstr "Puntos finales de la API para la %{subnetwork}"
 
 #: lib/block_scout_web/templates/api_docs/_metatags.html.eex:2
 #, elixir-autogen, elixir-format
 msgid "API for the %{subnetwork} - BlockScout"
-msgstr ""
+msgstr "API para la %{subnetwork} - BlockScout"
 
 #: lib/block_scout_web/templates/account/api_key/form.html.eex:7
 #: lib/block_scout_web/templates/account/api_key/form.html.eex:13
@@ -143,48 +143,48 @@ msgstr ""
 #: lib/block_scout_web/templates/account/api_key/index.html.eex:29
 #, elixir-autogen, elixir-format
 msgid "API key"
-msgstr ""
+msgstr "API key"
 
 #: lib/block_scout_web/templates/account/api_key/index.html.eex:7
 #: lib/block_scout_web/templates/account/common/_nav.html.eex:16
 #: lib/block_scout_web/templates/layout/_account_menu_item.html.eex:17
 #, elixir-autogen, elixir-format
 msgid "API keys"
-msgstr ""
+msgstr "API keys"
 
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:100
 #, elixir-autogen, elixir-format
 msgid "APIs"
-msgstr ""
+msgstr "APIs"
 
 #: lib/block_scout_web/templates/account/tag_address/index.html.eex:24
 #: lib/block_scout_web/templates/account/tag_transaction/index.html.eex:24
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:69
 #, elixir-autogen, elixir-format
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #: lib/block_scout_web/templates/account/watchlist/show.html.eex:25
 #, elixir-autogen, elixir-format
 msgid "Actions"
-msgstr ""
+msgstr "Acciones"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:451
 #, elixir-autogen, elixir-format
 msgid "Actual gas amount used by the transaction."
-msgstr ""
+msgstr "Cantidad real de gas utilizada por la transacción."
 
 #: lib/block_scout_web/templates/account/api_key/form.html.eex:7
 #: lib/block_scout_web/templates/account/custom_abi/form.html.eex:8
 #: lib/block_scout_web/templates/layout/_add_chain_to_mm.html.eex:10
 #, elixir-autogen, elixir-format
 msgid "Add"
-msgstr ""
+msgstr "Agregar"
 
 #: lib/block_scout_web/templates/account/api_key/index.html.eex:44
 #, elixir-autogen, elixir-format
 msgid "Add API key"
-msgstr ""
+msgstr "Agregar clave de API"
 
 #: lib/block_scout_web/templates/address_contract_verification_via_flattened_code/new.html.eex:86
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:76
