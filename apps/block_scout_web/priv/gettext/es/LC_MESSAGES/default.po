@@ -736,7 +736,7 @@ msgstr "Librerías del Contrato"
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_contract_name_field.html.eex:3
 #, elixir-autogen, elixir-format
 msgid "Contract Name"
-msgstr Nombre del Contrato"
+msgstr "Nombre del Contrato"
 
 #: lib/block_scout_web/templates/address_contract/index.html.eex:26
 #: lib/block_scout_web/templates/smart_contract/_functions.html.eex:11
@@ -1211,7 +1211,7 @@ msgstr "Error en transacciones internas"
 #: lib/block_scout_web/templates/transaction/_decoded_input_body.html.eex:33
 #, elixir-autogen, elixir-format
 msgid "Error rendering value"
-msgstr ""Error al renderizar el valor"
+msgstr "Error al renderizar el valor"
 
 #: lib/block_scout_web/templates/address/_balance_dropdown.html.eex:10
 #, elixir-autogen, elixir-format
