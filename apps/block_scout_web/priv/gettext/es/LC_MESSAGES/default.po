@@ -3254,21 +3254,21 @@ msgstr ""
 #: lib/block_scout_web/templates/smart_contract/_functions.html.eex:106
 #, elixir-autogen, elixir-format
 msgid "Write"
-msgstr ""
+msgstr "Escribir"
 
 #: lib/block_scout_web/templates/address/_tabs.html.eex:95
 #: lib/block_scout_web/templates/tokens/overview/_tabs.html.eex:34
 #: lib/block_scout_web/views/address_view.ex:381
 #, elixir-autogen, elixir-format
 msgid "Write Contract"
-msgstr ""
+msgstr "Escribir Contrato"
 
 #: lib/block_scout_web/templates/address/_tabs.html.eex:102
 #: lib/block_scout_web/templates/tokens/overview/_tabs.html.eex:48
 #: lib/block_scout_web/views/address_view.ex:382
 #, elixir-autogen, elixir-format
 msgid "Write Proxy"
-msgstr ""
+msgstr "Escribir Proxy"
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_fetch_constructor_args.html.eex:14
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_include_nightly_builds_field.html.eex:14
@@ -3277,134 +3277,134 @@ msgstr ""
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:43
 #, elixir-autogen, elixir-format
 msgid "Yes"
-msgstr ""
+msgstr "Sí"
 
 #: lib/block_scout_web/templates/account/api_key/index.html.eex:18
 #, elixir-autogen, elixir-format
 msgid "You can create 3 API keys per account."
-msgstr ""
+msgstr "Puede crear 3 claves API por cuenta."
 
 #: lib/block_scout_web/templates/account/custom_abi/index.html.eex:18
 #, elixir-autogen, elixir-format
 msgid "You can create up to 15 Custom ABIs per account."
-msgstr ""
+msgstr "Puede crear hasta 15 ABIs personalizados por cuenta."
 
 #: lib/block_scout_web/templates/account/public_tags_request/index.html.eex:11
 #, elixir-autogen, elixir-format
 msgid "You can request a public category tag which is displayed to all Blockscout users. Public tags may be added to contract or external addresses, and any associated transactions will inherit that tag. Clicking a tag opens a page with related information and helps provide context and data organization. Requests are sent to a moderator for review and approval. This process can take several days."
-msgstr ""
+msgstr "Puede solicitar una etiqueta de categoría pública que se muestra a todos los usuarios de Blockscout. Las etiquetas públicas se pueden agregar a contratos o direcciones externas, y cualquier transacción asociada heredará esa etiqueta. Al hacer clic en una etiqueta se abre una página con información relacionada y ayuda a proporcionar contexto y organización de datos. Las solicitudes se envían a un moderador para su revisión y aprobación. Este proceso puede tardar varios días."
 
 #: lib/block_scout_web/templates/account/tag_address/index.html.eex:14
 #, elixir-autogen, elixir-format
 msgid "You don't have address tags yet"
-msgstr ""
+msgstr "Aún no tiene etiquetas de dirección"
 
 #: lib/block_scout_web/templates/account/watchlist/show.html.eex:14
 #, elixir-autogen, elixir-format
 msgid "You don't have addresses on you watchlist yet"
-msgstr ""
+msgstr "Aún no tiene direcciones en su lista de seguimiento"
 
 #: lib/block_scout_web/templates/account/tag_transaction/index.html.eex:14
 #, elixir-autogen, elixir-format
 msgid "You don't have transaction tags yet"
-msgstr ""
+msgstr "Aún no tienes etiquetas de transacciones"
 
 #: lib/block_scout_web/templates/account/public_tags_request/form.html.eex:15
 #, elixir-autogen, elixir-format
 msgid "Your name"
-msgstr ""
+msgstr "Tu nombre"
 
 #: lib/block_scout_web/templates/account/public_tags_request/form.html.eex:14
 #, elixir-autogen, elixir-format
 msgid "Your name*"
-msgstr ""
+msgstr "Tu nombre*"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:111
 #, elixir-autogen, elixir-format
 msgid "at"
-msgstr ""
+msgstr "en"
 
 #: lib/block_scout_web/templates/address_token/overview.html.eex:52
 #, elixir-autogen, elixir-format
 msgid "balance of the address"
-msgstr ""
+msgstr "balance de la dirección"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:437
 #, elixir-autogen, elixir-format
 msgid "burned for this transaction. Equals Block Base Fee per Gas * Gas Used."
-msgstr ""
+msgstr "consumido en esta transacción. Equivale a la tasa base por gas del bloque * gas utilizado."
 
 #: lib/block_scout_web/templates/block/overview.html.eex:215
 #, elixir-autogen, elixir-format
 msgid "burned from transactions included in the block (Base fee (per unit of gas) * Gas Used)."
-msgstr ""
+msgstr "consumido de las transacciones incluidas en el bloque (tasa base por unidad de gas * gas utilizado)."
 
 #: lib/block_scout_web/templates/address_contract/index.html.eex:28
 #, elixir-autogen, elixir-format
 msgid "button"
-msgstr ""
+msgstr "botón"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:256
 #, elixir-autogen, elixir-format
 msgid "created"
-msgstr ""
+msgstr "creado"
 
 #: lib/block_scout_web/templates/api_docs/eth_rpc.html.eex:12
 #, elixir-autogen, elixir-format
 msgid "custom RPC"
-msgstr ""
+msgstr "RPC personalizado"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:149
 #, elixir-autogen, elixir-format
 msgid "doesn't include ERC20, ERC721, ERC1155 tokens)."
-msgstr ""
+msgstr "no incluye tokens ERC20, ERC721, ERC1155)."
 
 #: lib/block_scout_web/templates/common_components/_rap_pagination_container.html.eex:13
 #, elixir-autogen, elixir-format
 msgid "elements are displayed"
-msgstr ""
+msgstr "elementos se muestran"
 
 #: lib/block_scout_web/templates/smart_contract/_functions.html.eex:44
 #, elixir-autogen, elixir-format
 msgid "fallback"
-msgstr ""
+msgstr "por defecto"
 
 #: lib/block_scout_web/views/address_contract_view.ex:24
 #, elixir-autogen, elixir-format
 msgid "false"
-msgstr ""
+msgstr "falso"
 
 #: lib/block_scout_web/templates/address_logs/_logs.html.eex:10
 #: lib/block_scout_web/templates/transaction/_decoded_input.html.eex:12
 #: lib/block_scout_web/templates/transaction_log/_logs.html.eex:10
 #, elixir-autogen, elixir-format
 msgid "here"
-msgstr ""
+msgstr "aquí"
 
 #: lib/block_scout_web/templates/api_docs/eth_rpc.html.eex:9
 #, elixir-autogen, elixir-format
 msgid "here."
-msgstr ""
+msgstr "aquí."
 
 #: lib/block_scout_web/templates/smart_contract/_function_response.html.eex:3
 #, elixir-autogen, elixir-format
 msgid "method Response"
-msgstr ""
+msgstr "Respuesta del método"
 
 #: lib/block_scout_web/templates/common_components/_pagination_container.html.eex:41
 #, elixir-autogen, elixir-format
 msgid "of"
-msgstr ""
+msgstr "de"
 
 #: lib/block_scout_web/templates/smart_contract/_functions.html.eex:16
 #, elixir-autogen, elixir-format
 msgid "page"
-msgstr ""
+msgstr "página"
 
 #: lib/block_scout_web/templates/smart_contract/_functions.html.eex:46
 #, elixir-autogen, elixir-format
 msgid "receive"
-msgstr ""
+msgstr "recibir"
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:58
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:69
@@ -3412,58 +3412,58 @@ msgstr ""
 #: lib/block_scout_web/templates/api_docs/_eth_rpc_item.html.eex:70
 #, elixir-autogen, elixir-format
 msgid "required"
-msgstr ""
+msgstr "requerido"
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:59
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:70
 #, elixir-autogen, elixir-format
 msgid "string"
-msgstr ""
+msgstr "cadena"
 
 #: lib/block_scout_web/views/address_contract_view.ex:23
 #, elixir-autogen, elixir-format
 msgid "true"
-msgstr ""
+msgstr "verdadero"
 
 #: lib/block_scout_web/templates/address_contract_verification_via_flattened_code/new.html.eex:77
 #, elixir-autogen, elixir-format
 msgid "truffle flattener"
-msgstr ""
+msgstr "aplanador de Truffle"
 
 #: lib/block_scout_web/templates/layout/_account_menu_item.html.eex:29
 #, elixir-autogen, elixir-format
 msgid "Sign in"
-msgstr ""
+msgstr "Iniciar sesión"
 
 #: lib/block_scout_web/templates/layout/_account_menu_item.html.eex:11
 #, elixir-autogen, elixir-format
 msgid "Signed in as "
-msgstr ""
+msgstr "Sesión iniciada como "
 
 #: lib/block_scout_web/templates/transaction/not_found.html.eex:8
 #, elixir-autogen, elixir-format, fuzzy
 msgid "1. If you have just submitted this transaction please wait for at least 30 seconds before refreshing this page."
-msgstr ""
+msgstr "1. Si acabas de enviar esta transacción, espera al menos 30 segundos antes de actualizar esta página."
 
 #: lib/block_scout_web/templates/transaction/not_found.html.eex:9
 #, elixir-autogen, elixir-format, fuzzy
 msgid "2. It could still be in the TX Pool of a different node, waiting to be broadcasted."
-msgstr ""
+msgstr "2. Todavía podría estar en el TX Pool de otro nodo, esperando a ser transmitido."
 
 #: lib/block_scout_web/templates/transaction/not_found.html.eex:10
 #, elixir-autogen, elixir-format, fuzzy
 msgid "3. During times when the network is busy (i.e during ICOs) it can take a while for your transaction to propagate through the network and for us to index it."
-msgstr ""
+msgstr "3. Durante períodos en los que la red está ocupada (es decir, durante ICO), puede llevar un tiempo que tu transacción se propague por la red y que la indexemos."
 
 #: lib/block_scout_web/templates/transaction/not_found.html.eex:11
 #, elixir-autogen, elixir-format, fuzzy
 msgid "4. If it still does not show up after 1 hour, please check with your sender/exchange/wallet/transaction provider for additional information."
-msgstr ""
+msgstr "4. Si aún no aparece después de 1 hora, consulte con su proveedor de transacciones/emisor/intercambio/cartera para obtener información adicional."
 
 #: lib/block_scout_web/templates/internal_server_error/index.html.eex:8
 #, elixir-autogen, elixir-format
 msgid "An unexpected error has occurred. Try reloading the page, or come back soon and try again."
-msgstr ""
+msgstr "Se ha producido un error inesperado. Intente recargar la página, o vuelva pronto e intente de nuevo."
 
 #: lib/block_scout_web/templates/error422/index.html.eex:9
 #: lib/block_scout_web/templates/internal_server_error/index.html.eex:9
@@ -3471,89 +3471,89 @@ msgstr ""
 #: lib/block_scout_web/templates/transaction/not_found.html.eex:13
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Back to home"
-msgstr ""
+msgstr "Volver a inicio"
 
 #: lib/block_scout_web/templates/internal_server_error/index.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "Internal server error"
-msgstr ""
+msgstr "Error interno del servidor"
 
 #: lib/block_scout_web/templates/error422/index.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "Request cannot be processed"
-msgstr ""
+msgstr "No se puede procesar la solicitud"
 
 #: lib/block_scout_web/templates/transaction/not_found.html.eex:6
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Sorry, we are unable to locate this transaction hash"
-msgstr ""
+msgstr "Lo sentimos, no podemos localizar este hash de transacción"
 
 #: lib/block_scout_web/templates/page_not_found/index.html.eex:8
 #, elixir-autogen, elixir-format
 msgid "This page is no longer explorable! If you are lost, use the search bar to find what you are looking for."
-msgstr ""
+msgstr "¡Esta página ya no es exploratoria! Si estás perdido, utiliza la barra de búsqueda para encontrar lo que buscas."
 
 #: lib/block_scout_web/templates/error422/index.html.eex:8
 #, elixir-autogen, elixir-format
 msgid "Your request contained an error, perhaps a mistyped tx/block/address hash. Try again, and check the developer tools console for more info."
-msgstr ""
+msgstr "Tu solicitud contiene un error, tal vez un hash de transacción/bloque/dirección mal escrita. Inténtalo de nuevo y revisa la consola de herramientas para desarrolladores para obtener más información."
 
 #: lib/block_scout_web/templates/transaction/_actions.html.eex:101
 #, elixir-autogen, elixir-format
 msgid "%{qty} of <span class=\"text-muted\">Token ID [%{link_to_id}]</span>"
-msgstr ""
+msgstr "%{qty} de <span class=\"text-muted\">ID de Token [%{link_to_id}]</span>"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:204
 #, elixir-autogen, elixir-format
 msgid "Highlighted events of the transaction."
-msgstr ""
+msgstr "Eventos destacados de la transacción."
 
 #: lib/block_scout_web/templates/transaction/_actions.html.eex:92
 #, elixir-autogen, elixir-format
 msgid "Mint of %{address} <span class=\"text-muted\">To</span> %{to}"
-msgstr ""
+msgstr "Creación de %{address} <span class=\"text-muted\">Hacia</span> %{to}"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:206
 #, elixir-autogen, elixir-format
 msgid "Scroll to see more"
-msgstr ""
+msgstr "Desplázate para ver más"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:205
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Transaction Action"
-msgstr ""
+msgstr "Acción de Transacción"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input.html.eex:18
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Potential matches from contract method database:"
-msgstr ""
+msgstr "Posibles coincidencias de la base de datos de métodos de contrato:"
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_yul_contracts_switcher.html.eex:19
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Select Yes if you want to verify Yul contract."
-msgstr ""
+msgstr "Selecciona Sí si deseas verificar el contrato Yul."
 
 #: lib/block_scout_web/templates/verified_contracts/_metatags.html.eex:7
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Verified contracts, %{subnetwork}, %{coin}"
-msgstr ""
+msgstr "Contratos verificados, %{subnetwork}, %{coin}"
 
 #: lib/block_scout_web/templates/tokens/index.html.eex:38
 #, elixir-autogen, elixir-format
 msgid "Circulating Market Cap"
-msgstr ""
+msgstr "Capitalización de Mercado Circulante"
 
 #: lib/block_scout_web/templates/tokens/index.html.eex:48
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Holders Count"
-msgstr ""
+msgstr "Número de Titulares"
 
 #: lib/block_scout_web/templates/tokens/index.html.eex:43
 #, elixir-autogen, elixir-format, fuzzy
 msgid "Total Supply"
-msgstr ""
+msgstr "Suministro Total"
 
 #: lib/block_scout_web/templates/address_decompiled_contract/index.html.eex:29
 #, elixir-autogen, elixir-format
 msgid "There is no decompiled contracts for this address."
-msgstr ""
+msgstr "No hay contratos descompilados para esta dirección."
