@@ -1,11 +1,20 @@
 import $ from 'jquery'
-import { Chart, LineController, LineElement, PointElement, LinearScale, TimeScale, Title, Tooltip } from 'chart.js'
+import {
+  Chart,
+  LinearScale,
+  LineController,
+  LineElement,
+  PointElement,
+  TimeScale,
+  Title,
+  Tooltip
+} from 'chart.js'
 import 'chartjs-adapter-luxon'
 import humps from 'humps'
 import numeral from 'numeral'
-import { DateTime } from 'luxon'
-import { formatUsdValue } from '../lib/currency'
-import { isDarkMode } from '../lib/dark_mode'
+import {DateTime} from 'luxon'
+import {formatUsdValue} from '../lib/currency'
+import {isDarkMode} from '../lib/dark_mode'
 // @ts-ignore
 import sassVariables from '../../css/export-vars-to-js.module.scss'
 
@@ -273,8 +282,8 @@ class MarketHistoryChart {
 
     this.availableSupply = availableSupply
 
-    const txChartTitle = 'Daily transactions'
-    const marketChartTitle = 'Daily price and market cap'
+    const txChartTitle = 'Transacciones diarias'
+    const marketChartTitle = 'Precio diario y capitalización de mercado'
     let chartTitle = ''
     if (Object.keys(dataConfig).join() === 'transactions') {
       chartTitle = txChartTitle
