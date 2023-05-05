@@ -1,14 +1,14 @@
 import $ from 'jquery'
 // @ts-ignore
 import AutoComplete from '@tarekraafat/autocomplete.js/dist/autoComplete'
-import { getTextAdData, fetchTextAdData } from './ad'
-import { DateTime } from 'luxon'
-import { appendTokenIcon } from './token_icon'
-import { escapeHtml } from './utils'
-import { commonPath } from './path_helper'
+import {fetchTextAdData, getTextAdData} from './ad'
+import {DateTime} from 'luxon'
+import {appendTokenIcon} from './token_icon'
+import {escapeHtml} from './utils'
+import {commonPath} from './path_helper'
 import xss from 'xss'
 
-const placeHolder = 'Search by address, token symbol, name, transaction hash, or block number'
+const placeHolder = 'Buscar por dirección, símbolo del token, hash de transacción o número de bloque'
 const dataSrc = async (query, id) => {
   try {
     // Loading placeholder text
@@ -39,9 +39,9 @@ const resultsListElement = (list, data) => {
   </div>`
   info.innerHTML = adv
   if (data.results.length > 0) {
-    info.innerHTML += `Displaying <strong>${data.results.length}</strong> results`
+    info.innerHTML += `Mostrando <strong>${data.results.length}</strong> resultados`
   } else if (data.query !== '###') {
-    info.innerHTML += `Found <strong>${data.matches.length}</strong> matching results for `
+    info.innerHTML += `Encontrado/s <strong>${data.matches.length}</strong> resultado/s coincidentes para `
     const strong = document.createElement('strong')
     strong.appendChild(document.createTextNode(data.query))
     info.appendChild(strong)
