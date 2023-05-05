@@ -1060,247 +1060,247 @@ msgstr "Descripción*"
 #: lib/block_scout_web/templates/api_docs/_eth_rpc_item.html.eex:127
 #, elixir-autogen, elixir-format
 msgid "Details"
-msgstr ""
+msgstr "Detalles"
 
 #: lib/block_scout_web/templates/block/overview.html.eex:159
 #, elixir-autogen, elixir-format
 msgid "Difficulty"
-msgstr ""
+msgstr "Dificultad"
 
 #: lib/block_scout_web/templates/address_contract/index.html.eex:182
 #, elixir-autogen, elixir-format
 msgid "Displaying the init data provided of the creating transaction."
-msgstr ""
+msgstr "Mostrando los datos de inicio proporcionados en la transacción creadora."
 
 #: lib/block_scout_web/templates/csv_export/index.html.eex:32
 #, elixir-autogen, elixir-format
 msgid "Download"
-msgstr ""
-
-#: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:72
-#, elixir-autogen, elixir-format
-msgid "Drop all Solidity contract source files into the drop zone."
-msgstr ""
+msgstr "Descargar"
 
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:72
 #, elixir-autogen, elixir-format
 msgid "Drop all Solidity or Yul contract source files into the drop zone."
-msgstr ""
+msgstr "Arrastra todos los archivos de origen de contrato Solidity o Yul a la zona de arrastre."
 
 #: lib/block_scout_web/templates/address_contract_verification_via_json/new.html.eex:18
 #, elixir-autogen, elixir-format
 msgid "Drop sources and metadata JSON file or click here"
-msgstr ""
+msgstr "Arrastra los archivos de origen y el archivo JSON de metadatos o haz clic aquí."
 
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:67
 #, elixir-autogen, elixir-format
 msgid "Drop sources or click here"
-msgstr ""
+msgstr "Arrastra los archivos de origen o haz clic aquí."
+
+#: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:72
+#, elixir-autogen, elixir-format
+msgid "Drop all Solidity contract source files into the drop zone."
+msgstr "Arrastra todos los archivos de origen de contrato Solidity a la zona de arrastre."
 
 #: lib/block_scout_web/templates/address_contract_verification_via_standard_json_input/new.html.eex:28
 #, elixir-autogen, elixir-format
 msgid "Drop the standard input JSON file or click here"
-msgstr ""
+msgstr "Arrastra el archivo de entrada estándar JSON o haz clic aquí"
 
 #: lib/block_scout_web/templates/account/public_tags_request/form.html.eex:27
 #, elixir-autogen, elixir-format
 msgid "E-mail*"
-msgstr ""
+msgstr "E-mail*"
 
 #: lib/block_scout_web/templates/common_components/_minimal_proxy_pattern.html.eex:6
 #, elixir-autogen, elixir-format
 msgid "EIP-1167"
-msgstr ""
+msgstr "EIP-1167"
 
 #: lib/block_scout_web/views/transaction_view.ex:220
 #, elixir-autogen, elixir-format
 msgid "ERC-1155 "
-msgstr ""
+msgstr "ERC-1155 "
 
 #: lib/block_scout_web/views/transaction_view.ex:218
 #, elixir-autogen, elixir-format
 msgid "ERC-20 "
-msgstr ""
+msgstr "ERC-20 "
 
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:40
 #, elixir-autogen, elixir-format
 msgid "ERC-20 tokens (beta)"
-msgstr ""
+msgstr "ERC-20 tokens (beta)"
 
 #: lib/block_scout_web/views/transaction_view.ex:219
 #, elixir-autogen, elixir-format
 msgid "ERC-721 "
-msgstr ""
+msgstr "ERC-721 "
 
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:53
 #, elixir-autogen, elixir-format
 msgid "ERC-721, ERC-1155 tokens (NFT) (beta)"
-msgstr ""
+msgstr "ERC-721, ERC-1155 tokens (NFT) (beta)"
 
 #: lib/block_scout_web/templates/api_docs/eth_rpc.html.eex:4
 #, elixir-autogen, elixir-format
 msgid "ETH RPC API Documentation"
-msgstr ""
+msgstr "Documentación de la API ETH RPC"
 
 #: lib/block_scout_web/templates/address_contract/index.html.eex:83
 #: lib/block_scout_web/templates/address_contract_verification_via_flattened_code/new.html.eex:30
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:22
 #, elixir-autogen, elixir-format
 msgid "EVM Version"
-msgstr ""
+msgstr "Versión EVM"
 
 #: lib/block_scout_web/templates/address_contract_verification_via_flattened_code/new.html.eex:34
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:26
 #, elixir-autogen, elixir-format
 msgid "EVM version details"
-msgstr ""
+msgstr "Detalles de la versión de EVM"
 
 #: lib/block_scout_web/views/block_transaction_view.ex:7
 #, elixir-autogen, elixir-format
 msgid "Easy Cowboy! This block does not exist yet!"
-msgstr ""
+msgstr "¡Tranquilo vaquero! ¡Este bloque aún no existe!"
 
 #: lib/block_scout_web/templates/account/api_key/row.html.eex:16
 #: lib/block_scout_web/templates/account/custom_abi/row.html.eex:16
 #: lib/block_scout_web/templates/account/watchlist_address/row.html.eex:27
 #, elixir-autogen, elixir-format
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "Edit Watch list address"
-msgstr ""
+msgstr "Editar dirección de la lista de observación"
 
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:71
 #, elixir-autogen, elixir-format
 msgid "Email notifications"
-msgstr ""
+msgstr "Notificaciones por correo electrónico"
 
 #: lib/block_scout_web/templates/transaction/_emission_reward_tile.html.eex:5
 #, elixir-autogen, elixir-format
 msgid "Emission Contract"
-msgstr ""
+msgstr "Contrato de emisión"
 
 #: lib/block_scout_web/views/block_view.ex:73
 #, elixir-autogen, elixir-format
 msgid "Emission Reward"
-msgstr ""
+msgstr "Recompensa de emisión"
 
 #: lib/block_scout_web/templates/address_contract_verification_via_flattened_code/new.html.eex:72
 #, elixir-autogen, elixir-format
 msgid "Enter the Solidity Contract Code"
-msgstr ""
+msgstr "Introduzca el Código del Contrato Solidity"
 
 #: lib/block_scout_web/templates/address_contract_verification_vyper/new.html.eex:22
 #, elixir-autogen, elixir-format
 msgid "Enter the Vyper Contract Code"
-msgstr ""
+msgstr "Introduzca el Código del Contrato Vyper"
 
 #: lib/block_scout_web/templates/internal_transaction/_tile.html.eex:11
 #: lib/block_scout_web/templates/transaction/_decoded_input_body.html.eex:10
 #, elixir-autogen, elixir-format
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 #: lib/block_scout_web/templates/transaction/_tile.html.eex:11
 #, elixir-autogen, elixir-format
 msgid "Error in internal transactions"
-msgstr ""
+msgstr "Error en transacciones internas"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input_body.html.eex:33
 #, elixir-autogen, elixir-format
 msgid "Error rendering value"
-msgstr ""
+msgstr ""Error al renderizar el valor"
 
 #: lib/block_scout_web/templates/address/_balance_dropdown.html.eex:10
 #, elixir-autogen, elixir-format
 msgid "Error trying to fetch balances."
-msgstr ""
+msgstr "Error al intentar obtener los saldos."
 
 #: lib/block_scout_web/views/transaction_view.ex:373
 #, elixir-autogen, elixir-format
 msgid "Error: %{reason}"
-msgstr ""
+msgstr "Error: %{reason}"
 
 #: lib/block_scout_web/views/transaction_view.ex:371
 #, elixir-autogen, elixir-format
 msgid "Error: (Awaiting internal transactions for reason)"
-msgstr ""
+msgstr "Error: (Esperando transacciones internas por razón)"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:120
 #, elixir-autogen, elixir-format
 msgid "Error: Could not determine contract creator."
-msgstr ""
+msgstr "Error: No se pudo determinar el creador del contrato."
 
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:114
 #, elixir-autogen, elixir-format
 msgid "Eth RPC"
-msgstr ""
+msgstr "Eth RPC"
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:211
 #: lib/block_scout_web/templates/api_docs/_eth_rpc_item.html.eex:164
 #, elixir-autogen, elixir-format
 msgid "Example Value"
-msgstr ""
+msgstr "Valor de Ejemplo"
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:128
 #: lib/block_scout_web/templates/api_docs/_eth_rpc_item.html.eex:99
 #, elixir-autogen, elixir-format
 msgid "Execute"
-msgstr ""
+msgstr "Ejecutar"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input_body.html.eex:55
 #, elixir-autogen, elixir-format
 msgid "Expand"
-msgstr ""
+msgstr "Expandir"
 
 #: lib/block_scout_web/templates/csv_export/index.html.eex:10
 #, elixir-autogen, elixir-format
 msgid "Export Data"
-msgstr ""
+msgstr "Exportar Datos"
 
 #: lib/block_scout_web/templates/address_contract/index.html.eex:249
 #, elixir-autogen, elixir-format
 msgid "External libraries"
-msgstr ""
+msgstr "Librerías externas"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input.html.eex:40
 #, elixir-autogen, elixir-format
 msgid "Failed to decode input data."
-msgstr ""
+msgstr "No se pudo decodificar los datos de entrada."
 
 #: lib/block_scout_web/templates/address_logs/_logs.html.eex:35
 #: lib/block_scout_web/templates/transaction_log/_logs.html.eex:37
 #, elixir-autogen, elixir-format
 msgid "Failed to decode log data."
-msgstr ""
+msgstr "No se pudo decodificar los datos del log."
 
 #: lib/block_scout_web/templates/chain/gas_price_oracle_legend_item.html.eex:22
 #, elixir-autogen, elixir-format
 msgid "Fast"
-msgstr ""
+msgstr "Rápido"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:247
 #, elixir-autogen, elixir-format
 msgid "Fetching gas used..."
-msgstr ""
+msgstr "Obteniendo gas usado..."
 
 #: lib/block_scout_web/templates/tokens/overview/_details.html.eex:112
 #, elixir-autogen, elixir-format
 msgid "Fetching holders..."
-msgstr ""
+msgstr "Obteniendo poseedores..."
 
 #: lib/block_scout_web/templates/address/_balance_dropdown.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "Fetching tokens..."
-msgstr ""
+msgstr "Obteniendo tokens..."
 
 #: lib/block_scout_web/templates/address/overview.html.eex:194
 #: lib/block_scout_web/templates/address/overview.html.eex:202
 #, elixir-autogen, elixir-format
 msgid "Fetching transactions..."
-msgstr ""
+msgstr "Obteniendo transacciones..."
 
 #: lib/block_scout_web/templates/address/overview.html.eex:221
 #: lib/block_scout_web/templates/address/overview.html.eex:229
