@@ -1307,32 +1307,32 @@ msgstr "Obteniendo transacciones..."
 #: lib/block_scout_web/templates/tokens/overview/_details.html.eex:123
 #, elixir-autogen, elixir-format
 msgid "Fetching transfers..."
-msgstr ""
+msgstr "Obteniendo transferencias..."
 
 #: lib/block_scout_web/templates/verified_contracts/index.html.eex:15
 #, elixir-autogen, elixir-format
 msgid "Filter by compiler:"
-msgstr ""
+msgstr "Filtrar por compilador:"
 
 #: lib/block_scout_web/templates/admin/dashboard/index.html.eex:16
 #, elixir-autogen, elixir-format
 msgid "For any existing contracts in the database, insert all ABI entries into the contract_methods table. Use this in case you have verified smart contracts before early March 2019 and you want other contracts with the same functions to show those ABI's as candidate matches."
-msgstr ""
+msgstr "Para cualquier contrato existente en la base de datos, inserte todas las entradas ABI en la tabla de contract_methods. Use esto en caso de que haya verificado smart contracts antes de principios de marzo de 2019 y desee que otros contratos con las mismas funciones muestren esas ABI como posibles coincidencias."
 
 #: lib/block_scout_web/templates/visualize_sol2uml/index.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "For contract"
-msgstr ""
+msgstr "Para el contrato"
 
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:44
 #, elixir-autogen, elixir-format
 msgid "Forked Blocks (Reorgs)"
-msgstr ""
+msgstr "Bloques bifurcados (reorganizaciones)"
 
 #: lib/block_scout_web/templates/layout/_footer.html.eex:45
 #, elixir-autogen, elixir-format
 msgid "Forum"
-msgstr ""
+msgstr "Foro"
 
 #: lib/block_scout_web/templates/address_internal_transaction/index.html.eex:38
 #: lib/block_scout_web/templates/address_token_transfer/index.html.eex:40
@@ -1343,67 +1343,67 @@ msgstr ""
 #: lib/block_scout_web/views/address_transaction_view.ex:10
 #, elixir-autogen, elixir-format
 msgid "From"
-msgstr ""
+msgstr "Desde"
 
 #: lib/block_scout_web/templates/api_docs/_action_tile.html.eex:18
 #, elixir-autogen, elixir-format
 msgid "GET"
-msgstr ""
+msgstr "GET"
 
 #: lib/block_scout_web/templates/block/_tile.html.eex:67
 #: lib/block_scout_web/templates/block/overview.html.eex:187
 #: lib/block_scout_web/templates/transaction/overview.html.eex:399
 #, elixir-autogen, elixir-format
 msgid "Gas Limit"
-msgstr ""
+msgstr "Gas Limit"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:379
 #, elixir-autogen, elixir-format
 msgid "Gas Price"
-msgstr ""
+msgstr "Precio del gas"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:240
 #: lib/block_scout_web/templates/block/_tile.html.eex:73
 #: lib/block_scout_web/templates/block/overview.html.eex:178
 #, elixir-autogen, elixir-format
 msgid "Gas Used"
-msgstr ""
+msgstr "Gas utilizado"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:452
 #, elixir-autogen, elixir-format
 msgid "Gas Used by Transaction"
-msgstr ""
+msgstr "Gas utilizado por la transacción"
 
 #: lib/block_scout_web/templates/chain/gas_price_oracle_legend_item.html.eex:3
 #: lib/block_scout_web/templates/chain/gas_price_oracle_legend_item.html.eex:18
 #, elixir-autogen, elixir-format
 msgid "Gas tracker"
-msgstr ""
+msgstr "Rastreador de gas"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:239
 #, elixir-autogen, elixir-format
 msgid "Gas used by the address."
-msgstr ""
+msgstr "Gas utilizado por la dirección."
 
 #: lib/block_scout_web/templates/block/overview.html.eex:60
 #, elixir-autogen, elixir-format
 msgid "Genesis Block"
-msgstr ""
+msgstr "Bloque Genesis"
 
 #: lib/block_scout_web/templates/layout/_footer.html.eex:24
 #, elixir-autogen, elixir-format
 msgid "Github"
-msgstr ""
+msgstr "Github"
 
 #: lib/block_scout_web/templates/common_components/_rap_pagination_container.html.eex:8
 #, elixir-autogen, elixir-format
 msgid "Go to"
-msgstr ""
+msgstr "Ir a"
 
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:104
 #, elixir-autogen, elixir-format
 msgid "GraphQL"
-msgstr ""
+msgstr "GraphQL"
 
 #: lib/block_scout_web/templates/chain/gas_price_oracle_legend_item.html.eex:11
 #: lib/block_scout_web/templates/chain/gas_price_oracle_legend_item.html.eex:20
@@ -1414,97 +1414,97 @@ msgstr ""
 #: lib/block_scout_web/views/wei_helper.ex:77
 #, elixir-autogen, elixir-format
 msgid "Gwei"
-msgstr ""
+msgstr "Gwei"
 
 #: lib/block_scout_web/templates/block/overview.html.eex:123
 #, elixir-autogen, elixir-format
 msgid "Hash"
-msgstr ""
+msgstr "Hash"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:480
 #: lib/block_scout_web/templates/transaction/overview.html.eex:484
 #, elixir-autogen, elixir-format
 msgid "Hex (Default)"
-msgstr ""
+msgstr "Hex (Default)"
 
 #: lib/block_scout_web/templates/tokens/overview/_details.html.eex:108
 #, elixir-autogen, elixir-format
 msgid "Holders"
-msgstr ""
+msgstr "Holders"
 
 #: lib/block_scout_web/templates/api_docs/eth_rpc.html.eex:11
 #, elixir-autogen, elixir-format
 msgid "However, in general, the"
-msgstr ""
+msgstr "Sin embargo, en general, el"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input.html.eex:19
 #, elixir-autogen, elixir-format
 msgid "IMPORTANT: This information is a best guess based on similar functions from other verified contracts."
-msgstr ""
+msgstr "IMPORTANTE: Esta información es una mejor suposición basada en funciones similares de otros contratos verificados."
 
 #: lib/block_scout_web/templates/internal_transaction/_tile.html.eex:42
 #: lib/block_scout_web/templates/transaction/_tile.html.eex:92
 #, elixir-autogen, elixir-format
 msgid "IN"
-msgstr ""
+msgstr "IN"
 
 #: lib/block_scout_web/templates/address_contract_verification_via_flattened_code/new.html.eex:56
 #: lib/block_scout_web/templates/address_contract_verification_via_multi_part_files/new.html.eex:48
 #, elixir-autogen, elixir-format
 msgid "If you enabled optimization during compilation, select yes."
-msgstr ""
+msgstr "Si habilitó la optimización durante la compilación, seleccione Sí."
 
 #: lib/block_scout_web/templates/address/overview.html.eex:133
 #, elixir-autogen, elixir-format
 msgid "Implementation"
-msgstr ""
+msgstr "Implementación"
 
 #: lib/block_scout_web/templates/address/overview.html.eex:132
 #, elixir-autogen, elixir-format
 msgid "Implementation address of the proxy contract."
-msgstr ""
+msgstr "Dirección de implementación del contrato proxy."
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_include_nightly_builds_field.html.eex:3
 #, elixir-autogen, elixir-format
 msgid "Include nightly builds"
-msgstr ""
+msgstr "Incluir construcciones nocturnas"
 
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:30
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:43
 #: lib/block_scout_web/templates/account/watchlist_address/form.html.eex:56
 #, elixir-autogen, elixir-format
 msgid "Incoming"
-msgstr ""
+msgstr "Entrante"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:464
 #, elixir-autogen, elixir-format
 msgid "Index position of Transaction in the block."
-msgstr ""
+msgstr "Posición de índice de la transacción en el bloque."
 
 #: lib/block_scout_web/templates/block/overview.html.eex:249
 #, elixir-autogen, elixir-format
 msgid "Index position(s) of referenced stale blocks."
-msgstr ""
+msgstr "Posición(es) de índice de bloques antiguos referenciados."
 
 #: lib/block_scout_web/templates/log/_data_decoded_view.html.eex:6
 #, elixir-autogen, elixir-format
 msgid "Indexed?"
-msgstr ""
+msgstr "¿Indexado?"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input.html.eex:3
 #, elixir-autogen, elixir-format
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:245
 #, elixir-autogen, elixir-format
 msgid "Interacted With (To)"
-msgstr ""
+msgstr "Interactuó con (Para)"
 
 #: lib/block_scout_web/templates/internal_transaction/_tile.html.eex:7
 #, elixir-autogen, elixir-format
 msgid "Internal Transaction"
-msgstr ""
+msgstr "Transacción Interna"
 
 #: lib/block_scout_web/templates/address/_tabs.html.eex:28
 #: lib/block_scout_web/templates/address_internal_transaction/index.html.eex:17
@@ -1514,14 +1514,14 @@ msgstr ""
 #: lib/block_scout_web/views/transaction_view.ex:532
 #, elixir-autogen, elixir-format
 msgid "Internal Transactions"
-msgstr ""
+msgstr "Transacciones Internas"
 
 #: lib/block_scout_web/templates/tokens/inventory/index.html.eex:16
 #: lib/block_scout_web/templates/tokens/overview/_tabs.html.eex:19
 #: lib/block_scout_web/views/tokens/overview_view.ex:42
 #, elixir-autogen, elixir-format
 msgid "Inventory"
-msgstr ""
+msgstr "Inventario"
 
 #: lib/block_scout_web/templates/address_contract_verification_common_fields/_yul_contracts_switcher.html.eex:3
 #, elixir-autogen, elixir-format
