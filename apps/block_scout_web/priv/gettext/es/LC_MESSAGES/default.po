@@ -3227,7 +3227,7 @@ msgstr "Esperando la confirmación de la transacción..."
 #: lib/block_scout_web/templates/chain/show.html.eex:139
 #, elixir-autogen, elixir-format
 msgid "Wallet addresses"
-msgstr "Direcciones de cartera"
+msgstr "Direcciones de carteras"
 
 #: lib/block_scout_web/templates/common_components/_changed_bytecode_warning.html.eex:3
 #, elixir-autogen, elixir-format
