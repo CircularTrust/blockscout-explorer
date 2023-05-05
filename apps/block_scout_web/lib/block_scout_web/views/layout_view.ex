@@ -65,7 +65,7 @@ defmodule BlockScoutWeb.LayoutView do
 
   def issue_link(conn) do
     params = [
-      labels: "BlockScout",
+      labels: "CircularTrust",
       body: issue_body(conn),
       title: subnetwork_title() <> ": <Issue Title>"
     ]
@@ -87,10 +87,6 @@ defmodule BlockScoutWeb.LayoutView do
     *Describe your issue here.*
 
     ### Environment
-    * Elixir Version: #{System.version()}
-    * Erlang Version: #{System.otp_release()}
-    * BlockScout Version: #{version()}
-
     * User Agent: `#{user_agent}`
 
     ### Steps to reproduce
@@ -128,7 +124,7 @@ defmodule BlockScoutWeb.LayoutView do
   end
 
   def release_link_from_version(version) do
-    repo = "https://github.com/blockscout/blockscout"
+    repo = "https://github.com/CircularTrust/"
 
     if String.contains?(version, "+commit.") do
       commit_hash =
