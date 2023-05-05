@@ -250,11 +250,6 @@ msgstr "Dirección (externa o del contrato) que recibe la transacción."
 msgid "Address (external or contract) sending the transaction."
 msgstr "Dirección (externa o del contrato) que envía la transacción."
 
-#: lib/block_scout_web/templates/transaction/overview.html.eex:225
-#, elixir-autogen, elixir-format
-msgid "Address (external or contract) sending the transaction."
-msgstr "Dirección (externa o del contrato) que envía la transacción."
-
 #: lib/block_scout_web/templates/account/common/_nav.html.eex:10
 #: lib/block_scout_web/templates/account/tag_address/index.html.eex:7
 #: lib/block_scout_web/templates/layout/_account_menu_item.html.eex:15
@@ -338,12 +333,12 @@ msgstr "Apps"
 #: lib/block_scout_web/templates/chain/gas_price_oracle_legend_item.html.eex:21
 #, elixir-autogen, elixir-format
 msgid "Average"
-msgstr ""
+msgstr "Promedio"
 
 #: lib/block_scout_web/templates/chain/show.html.eex:101
 #, elixir-autogen, elixir-format
 msgid "Average block time"
-msgstr "Promedio"
+msgstr "Tiempo promedio de bloque"
 
 #: lib/block_scout_web/templates/account/api_key/form.html.eex:25
 #, elixir-autogen, elixir-format
@@ -451,44 +446,44 @@ msgstr "Bloque pendiente"
 #: lib/block_scout_web/templates/block/overview.html.eex:158
 #, elixir-autogen, elixir-format
 msgid "Block difficulty for miner, used to calibrate block generation time (Note: constant in POA based networks)."
-msgstr ""
+msgstr "Dificultad del bloque para el minero, utilizado para calibrar el tiempo de generación de bloques (Nota: constante en redes basadas en POA)."
 
 #: lib/block_scout_web/views/block_transaction_view.ex:15
 #, elixir-autogen, elixir-format
 msgid "Block not found, please try again later."
-msgstr ""
+msgstr "No se ha encontrado el bloque, por favor inténtalo de nuevo más tarde."
 
 #: lib/block_scout_web/templates/transaction/overview.html.eex:160
 #, elixir-autogen, elixir-format
 msgid "Block number containing the transaction."
-msgstr ""
+msgstr "Número de bloque que contiene la transacción."
 
 #: lib/block_scout_web/templates/address/overview.html.eex:257
 #, elixir-autogen, elixir-format
 msgid "Block number in which the address was updated."
-msgstr ""
+msgstr "Número de bloque en el que se actualizó la dirección."
 
 #: lib/block_scout_web/templates/chain/_metatags.html.eex:4
 #, elixir-autogen, elixir-format
 msgid "BlockScout provides analytics data, API, and Smart Contract tools for the %{subnetwork}"
-msgstr ""
+msgstr "BlockScout proporciona datos de análisis, API y herramientas de Smart Contract para la red %{subnetwork}."
 
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:29
 #, elixir-autogen, elixir-format
 msgid "Blockchain"
-msgstr "Cadena de bloques"
+msgstr "Blockchain"
 
 #: lib/block_scout_web/templates/chain/show.html.eex:154
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:34
 #: lib/block_scout_web/templates/layout/_topnav.html.eex:38
 #, elixir-autogen, elixir-format
 msgid "Blocks"
-msgstr ""
+msgstr "Bloques"
 
 #: lib/block_scout_web/templates/layout/app.html.eex:46
 #, elixir-autogen, elixir-format
 msgid "Blocks Indexed"
-msgstr ""
+msgstr "Bloques indexados"
 
 #: lib/block_scout_web/templates/address/_tabs.html.eex:48
 #: lib/block_scout_web/templates/address/overview.html.eex:275
@@ -496,38 +491,38 @@ msgstr ""
 #: lib/block_scout_web/views/address_view.ex:384
 #, elixir-autogen, elixir-format
 msgid "Blocks Validated"
-msgstr ""
+msgstr "Bloques validados."
 
 #: lib/block_scout_web/templates/layout/app.html.eex:48
 #, elixir-autogen, elixir-format
 msgid "Blocks With Internal Transactions Indexed"
-msgstr ""
+msgstr "Bloques indexados con transacciones internas"
 
 #: lib/block_scout_web/templates/layout/_footer.html.eex:22
 #, elixir-autogen, elixir-format
 msgid "Blockscout is a tool for inspecting and analyzing EVM based blockchains. Blockchain explorer for Ethereum Networks."
-msgstr ""
+msgstr "Blockscout es una herramienta para inspeccionar y analizar blockchains basadas en EVM. Es un explorador de blockchain para redes Ethereum."
 
 #: lib/block_scout_web/templates/transaction_state/_state_change.html.eex:8
 #, elixir-autogen, elixir-format
 msgid "Burn address"
-msgstr ""
+msgstr "Dirección de quemado"
 
 #: lib/block_scout_web/templates/block/_tile.html.eex:64
 #: lib/block_scout_web/templates/block/overview.html.eex:216
 #, elixir-autogen, elixir-format
 msgid "Burnt Fees"
-msgstr ""
+msgstr "Tarifas quemadas"
 
 #: lib/block_scout_web/templates/address_token/overview.html.eex:65
 #, elixir-autogen, elixir-format
 msgid "CRC Worth"
-msgstr ""
+msgstr "Valor CRC"
 
 #: lib/block_scout_web/templates/common_components/_csv_export_button.html.eex:2
 #, elixir-autogen, elixir-format
 msgid "CSV"
-msgstr ""
+msgstr "CSV"
 
 #: lib/block_scout_web/templates/transaction/_decoded_input_body.html.eex:10
 #: lib/block_scout_web/views/internal_transaction_view.ex:21
