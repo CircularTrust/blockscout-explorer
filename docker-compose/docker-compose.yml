@@ -43,6 +43,11 @@ services:
       - 4000:4000
     volumes:
       - ./logs/:/app/logs/
+    logging:
+      driver: "json-file"
+      options:
+        max-file: 5
+        max-size: 10m
 
   smart-contract-verifier:
     extends:
